@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Ordering System</title>
+<link rel="stylesheet" href="ord.css">
+</head>
+
+<body>
+
+<header>
+<h1>My Food Restaurant</h1>
+</header>
+
+<section class="products">
+
+<div class="product">
+<img src="Burger.jpg" width="200">
+<h3>Burger</h3>
+<p>$5</p>
+<button onclick="addToCart('Burger',5)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="Pizza.jpg" width="200">
+<h3>Pizza</h3>
+<p>$8</p>
+<button onclick="addToCart('Pizza',8)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="rice.jpg" width="200">
+<h3>Fried Rice</h3>
+<p>$6</p>
+<button onclick="addToCart('Rice',6)">Add to Cart</button>
+</div>
+
+</section>
+
+<h2>Your Cart</h2>
+
+<ul id="cart"></ul>
+
+<h3>Total: $<span id="total">0</span></h3>
+
+<h2>Customer Information</h2>
+
+<input id="name" placeholder="Your Name"><br><br>
+<input id="phone" placeholder="Phone Number"><br><br>
+
+<button onclick="sendOrder()">Place Order</button>
+
+<script src="ord.js"></script>
+
+</body>
+</html>
